@@ -1,4 +1,4 @@
-# Daikibo Industrials – Web Traffic Analysis & Breach Investigation
+# Daikibo Industrials – Web Traffic Analysis & Suspicious Web Traffic Investigation
 
 **Project Type:** Cybersecurity Investigation  
 **Focus Area:** Web Traffic Analysis | Security Monitoring | Incident Investigation  
@@ -50,7 +50,7 @@ The investigation identified the following user ID as suspicious:
 
 `mdB7yD2dp1BFZPontHBQ1Z`
 
-The account displayed an unusual request pattern that required further investigation.
+Requests associated with this user ID displayed an unusual pattern that required further investigation.
 
 ### Finding 2: Repeated Hourly Requests
 
@@ -102,7 +102,7 @@ The findings highlight several potential risks:
 1. Preserve the original logs and relevant evidence.
 2. Review the suspicious account's activity and permissions.
 3. Reset credentials and revoke active sessions if unauthorised use is suspected.
-4. Investigate the internal device associated with the activity.
+4. Investigate the device and source IP associated with the activity.
 5. Review VPN, authentication, and endpoint security logs.
 6. Determine what information the account could access.
 
