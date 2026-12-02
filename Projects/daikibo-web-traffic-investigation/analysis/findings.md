@@ -13,4 +13,4 @@ The account checked all four factory locations during each observed cycle.
 The suspicious activity did not show the normal supporting page-resource requests expected from manual dashboard access.
 
 ## Assessment
-The pattern was consistent with automated data collection. Further evidence is required to determine the cause and establish whether information was exfiltrated.bv
+The pattern was consistent with automated data collection. Further evidence is required to determine the cause and establish whether information was exfiltrated.
