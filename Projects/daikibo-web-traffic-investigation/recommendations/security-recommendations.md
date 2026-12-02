@@ -15,5 +15,13 @@
 5. Strengthen network segmentation.
 6. Maintain centralised logging and appropriate retention.
 
+## Continuous Security Improvement
+
+1. Conduct periodic access reviews for internal applications.
+2. Regularly test incident response procedures.
+3. Review security alerts to reduce false positives and improve detection.
+4. Assess security controls against emerging threats.
+5. Provide regular cybersecurity awareness training to employees.
+
 ## Security Objective
 Reduce the risk of unauthorised account use, improve visibility into internal application activity, and strengthen protection of organisational information.
